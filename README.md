@@ -65,3 +65,8 @@ A Web3 engineering role may use mainstream stacks and not require prior crypto e
 Separate compensation geography from remote eligibility. "Remote", "APAC", "Global" or a USD salary field does not prove a candidate can work from any country or receive the US pay zone. Verify the permitted work countries, employer entity, contract and work authorization.
 
 Treat AI automation risk as a secondary, role-specific dimension. Do not let generic AI anxiety displace evidence about salary, entry-level openings, competition, portability and legal work location.
+
+
+## Research records
+
+- [2026-11-30: Web3 vs conventional software market comparison](research/2026-11-30-web3-vs-web2-market-comparison.md) — matched salary signals, junior hiring structure, actual role deltas, remote restrictions, evidence limits and conditional conclusions. This is public market research only; personal goals and private project state remain in the owner's private Library.
