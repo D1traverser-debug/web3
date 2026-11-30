@@ -1,0 +1,30 @@
+# Web3 career research
+
+A reusable, evidence-driven workflow for evaluating Web3 technical careers and learning pathways. This public repository contains general methods only. Individual goals, personal records, job applications, private research and current personal state belong in the owner's private workspace, not here.
+
+## Governance
+
+Reuse [cognition-agent-os](https://github.com/D1traverser-debug/cognition-agent-os) for opt-in goal recovery, recursive decision review, primary-source study, competing hypotheses, authorized execution and independent result verification. Do not create another controller or infer that the CAOS runtime is connected.
+
+For a career-research task, first establish the actual goal and constraints from the authorized private source. Separate owner decisions, assistant proposals, current observations, historical evidence and unresolved questions. A correction supersedes only dependent conclusions. Do not treat this README as personal goal authority or an employment guarantee.
+
+## Research architecture
+
+- Market: collect distinct current roles from employer career pages or official ATS; use aggregators only as discovery leads. Record dates, source links, scope, deduplication and uncertainty. Compare junior, intermediate and senior roles separately.
+- Career ontology: distinguish general engineering, blockchain application engineering, native contract/protocol engineering, and core infrastructure/research. Classify by real tasks and required skills, not job titles. Native specificity is not equivalent to compensation, scarcity or AI resilience.
+- Candidate selection: compare backend/platform, wallets/payments, blockchain data/indexing, smart contracts, DeFi, cross-chain, oracle, security/audit, testing/tooling, core infrastructure, and relevant AI intersections. Evaluate prerequisites, realistic entry, learning cost, portability, task automation, compensation and working conditions; do not preselect a path based on previous employment.
+- International employment: separately verify nationality eligibility, authorized work locations, employer entity, visa sponsorship, compensation geography, contract type, tax and business compliance. Remote/APAC/worldwide labels alone are not proof. Compare local and remote arrangements and employer-sponsored relocation.
+- Learning: reverse-map validated role requirements to practical projects, independently checked skills, technical communication and interview outcomes. Do not use course completion as a hiring proxy.
+- Offer evaluation: separate guaranteed cash compensation from contingent bonuses, token and equity; consider taxes, insurance, leave, work hours, time-zone overlap, on-call, cost of living, employment stability and legal work authorization. No relocation or job exit based merely on advertised pay or an unconfirmed immigration route.
+
+## Research record contract
+
+For each role: employer; title; official URL; date; open/closed/unknown status; level; duties; general skill prerequisites; Web3-specific skill delta; work location; eligibility; sponsorship; fixed cash and applicable pay zone; benefits/work pattern; source quality; uncertainties; next verification action. Historical records remain historical until refreshed. Avoid arbitrary scores and fake precision.
+
+For each material decision: goal and constraints; alternatives; original evidence; disconfirming evidence; selected conditional route; rejected routes; dependencies; reopen criteria; independent acceptance. Revisit upstream assumptions when the evidence changes.
+
+## Acceptance and continuity
+
+A career route is a candidate until realistic entry and a credible progression path are supported by primary evidence and skill trials. Actual employment and compensation require real employer confirmation and offer/contract verification. Personal state is maintained only in the owner's private project; do not publish it or raw private conversations here. No automated job applications, external outreach, financial commitments or immigration filings without separate authorization. No background progress is implied.
+
+Status: reusable research workflow initialized; no personal career decision or hiring outcome is certified by this repository.
