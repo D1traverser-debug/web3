@@ -28,3 +28,21 @@ For each material decision: goal and constraints; alternatives; original evidenc
 A career route is a candidate until realistic entry and a credible progression path are supported by primary evidence and skill trials. Actual employment and compensation require real employer confirmation and offer/contract verification. Personal state is maintained only in the owner's private project; do not publish it or raw private conversations here. No automated job applications, external outreach, financial commitments or immigration filings without separate authorization. No background progress is implied.
 
 Status: reusable research workflow initialized; no personal career decision or hiring outcome is certified by this repository.
+
+
+## Compare conventional software and Web3 roles
+
+Do not infer a salary premium or easier hiring from the industry label. Compare matched role families and seniority:
+
+- Conventional backend/platform/data/infrastructure.
+- Exchange, stablecoin/payment, wallet/custody and asset-ledger engineering.
+- Blockchain data, RPC, indexing, node and developer infrastructure.
+- Smart-contract development/security and protocol/chain infrastructure.
+
+For every sample, normalize geography and permitted work location, seniority, employer maturity, base salary versus total compensation, equity/token treatment, contract type and hiring date. Advertised salary is not realized compensation. Salary disclosure creates selection bias; undisclosed postings must remain visible in the job-count denominator.
+
+Separate three different quantities: (1) specialist skill scarcity, (2) number of genuine openings, and (3) applicants per opening. A small candidate pool does not prove low competition when vacancies are also scarce or remote roles attract global applicants. If matched applicant data is unavailable, state UNKNOWN rather than estimate a competition ratio.
+
+A Web3-specific premium requires evidence of valuable domain responsibility, not merely familiarity with a chain SDK. Examples include custody/key management, digital-asset ledger correctness, transaction finality/reorg handling, cross-chain security, protocol execution, smart-contract risk and regulated digital-asset payments. A transferable engineering foundation plus production-grade domain depth is a hypothesis to test, not a default career decision.
+
+Treat AI replacement risk as one secondary dimension. Distinguish AI-tool fluency from automation of the role's core accountability; do not let broad AI anxiety substitute for role-level evidence.
