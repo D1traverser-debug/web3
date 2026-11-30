@@ -131,3 +131,7 @@ Source: [Indeed/Glassdoor Workplace Trends Report 2027](https://blog.glassdoor.c
 
 ### Source-level precision correction
 The original NodeFlair 2025 PDF was re-opened. The <200-data warning belongs to the Mid Blockchain Engineer row, not the Junior row. The Junior row is unflagged; its exact count is not disclosed. This corrects an earlier summary that mistakenly applied the warning to Junior. The Singapore junior +25% median difference is therefore a stronger matched-market signal, while the broad Software Engineer comparator and 2025 data vintage remain limitations. Source: https://static1.squarespace.com/static/5530dddfe4b0679504639dc1/t/67f529d17d8fd40f4834339f/1744120359991/NodeFlair%2BSalary%2BReport%2B2025.pdf
+
+
+### 2026 current-page check
+NodeFlair's Singapore Blockchain Engineer page updated 27 October 2026 reports an all-seniority median of S$9,000/month and a small number of historical Junior submissions (S$5,000 and S$7,500 from more than one to two years earlier). It does not publish a current Junior percentile distribution. Do not use the all-level median as a current junior benchmark. Source: https://nodeflair.com/salaries/singapore-blockchain-engineer-salary
