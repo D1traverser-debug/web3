@@ -70,3 +70,6 @@ Treat AI automation risk as a secondary, role-specific dimension. Do not let gen
 ## Research records
 
 - [2026-11-30: Web3 vs conventional software market comparison](research/2026-11-30-web3-vs-web2-market-comparison.md) — matched salary signals, junior hiring structure, actual role deltas, remote restrictions, evidence limits and conditional conclusions. This is public market research only; personal goals and private project state remain in the owner's private Library.
+
+
+- [2026-11-30 W01: current entry-level jobs and mobility gates](research/2026-11-30-w01-entry-level-jobs-and-mobility-gates.md) — current employer postings and local salary benchmarks across Singapore, Hong Kong, Taiwan and US-remote roles; experience gates, applicant counters, remote-country limits and visa thresholds. No personal user data included.
