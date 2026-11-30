@@ -46,3 +46,22 @@ Separate three different quantities: (1) specialist skill scarcity, (2) number o
 A Web3-specific premium requires evidence of valuable domain responsibility, not merely familiarity with a chain SDK. Examples include custody/key management, digital-asset ledger correctness, transaction finality/reorg handling, cross-chain security, protocol execution, smart-contract risk and regulated digital-asset payments. A transferable engineering foundation plus production-grade domain depth is a hypothesis to test, not a default career decision.
 
 Treat AI replacement risk as one secondary dimension. Distinguish AI-tool fluency from automation of the role's core accountability; do not let broad AI anxiety substitute for role-level evidence.
+
+
+## Talent shortage, entry-level access and compensation
+
+Never use "the industry needs talent" as a proxy for "beginners can get hired." Separate:
+1. specialist scarcity among experienced candidates;
+2. the count/share of genuine junior full-time vacancies;
+3. internship/graduate roles;
+4. applications per vacancy and, where possible, qualified applicants per vacancy.
+
+A market can have unfilled senior specialist roles while offering very few junior jobs. Infer seniority from the full job description and required experience, not title keywords alone. Keep internships separate from paid full-time junior employment. Platform application data is channel-specific and may not represent qualified applicants or the whole market.
+
+For compensation, compare the same country/work location, currency, seniority, role family, date, basic cash vs total compensation, and employment type. State sample size and source method. A salary premium observed in a small sample is a signal, not a universal causal effect. Keep salary-disclosing postings separate from total vacancy counts to avoid selection bias.
+
+A Web3 engineering role may use mainstream stacks and not require prior crypto experience. This can make conventional software skills a valid route into a Web3 employer, without proving that every such role has a Web3 premium. Learn deep chain-specific technology only when the target role's actual responsibilities and verified hiring demand justify it.
+
+Separate compensation geography from remote eligibility. "Remote", "APAC", "Global" or a USD salary field does not prove a candidate can work from any country or receive the US pay zone. Verify the permitted work countries, employer entity, contract and work authorization.
+
+Treat AI automation risk as a secondary, role-specific dimension. Do not let generic AI anxiety displace evidence about salary, entry-level openings, competition, portability and legal work location.
