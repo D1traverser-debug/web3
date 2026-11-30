@@ -31,7 +31,7 @@ NodeFlair's 2025 report defines junior as typically 0–2 years and reports Sing
 | Software Engineer | S$5,000/month | S$60,000 |
 | Blockchain Engineer | S$6,250/month | S$75,000 |
 
-Observed difference: **+25%** for Blockchain Engineer. This is a genuine matched-market premium signal. However, NodeFlair flags the blockchain salary group as fewer than 200 data points and potentially less accurate. The software engineer category includes frontend, backend and full-stack. Do not generalize this 25% to every Web3 job or every employer.
+Observed difference: **+25%** for Blockchain Engineer. This is a genuine matched-market premium signal. Precision note from the original PDF: the Junior Blockchain Engineer row is **not** flagged by NodeFlair's fewer-than-200 threshold; the Mid row is flagged. The exact junior count is not disclosed. The software engineer category includes frontend, backend and full-stack, and the report is from 2025 rather than a live 2026 feed. Do not generalize this 25% to every Web3 job or every employer.
 
 Sources: [NodeFlair 2025 Salary Report](https://nodeflair.com/salaries/report-2025.pdf), methodology pp. 7–9; Singapore Software Engineer p. 11; Blockchain Engineer p. 13.
 
@@ -127,3 +127,7 @@ Source: [Indeed/Glassdoor Workplace Trends Report 2027](https://blog.glassdoor.c
 - No apples-to-apples qualified-applicant-per-opening data for Web2 and Web3 junior engineering was found.
 - Current official job samples must be collected separately for Singapore, Hong Kong, Taiwan and relocation-eligible US, with exact experience, pay, work-location eligibility and visa sponsorship.
 - Do not lock a language or course plan until those role samples are verified.
+
+
+### Source-level precision correction
+The original NodeFlair 2025 PDF was re-opened. The <200-data warning belongs to the Mid Blockchain Engineer row, not the Junior row. The Junior row is unflagged; its exact count is not disclosed. This corrects an earlier summary that mistakenly applied the warning to Junior. The Singapore junior +25% median difference is therefore a stronger matched-market signal, while the broad Software Engineer comparator and 2025 data vintage remain limitations. Source: https://static1.squarespace.com/static/5530dddfe4b0679504639dc1/t/67f529d17d8fd40f4834339f/1744120359991/NodeFlair%2BSalary%2BReport%2B2025.pdf
