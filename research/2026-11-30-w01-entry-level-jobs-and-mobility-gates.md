@@ -224,3 +224,47 @@ H-1B requires a US employer/petitioner to file a petition. A remote job ad is no
 - Junior trading is high-pay but quantitative and high-pressure, not a default fit for candidates prioritizing predictable hours.
 - “Remote” must be evaluated by permitted work country, local payroll/contract, work authorization and time zone—not by label alone.
 - No final route or learning curriculum is selected. Next work should focus on full-time 1–3-year roles and actual salary/work-country eligibility.
+
+
+## 8. Additional Hong Kong and Binance regional roles
+
+### Hong Kong — Universe Action, Senior/Junior Java Developer
+Listing: https://bebee.com/hk/jobs/senior-junior-java-developer-universe-action-limited-kowloon-bay-kwun-tong-district--t7xk-879615572
+
+- Full-time, on-site, Kowloon Bay; listing about one week old and close date 16 Dec 2026.
+- Builds and maintains Web3/blockchain/telecom systems, backend upgrades, performance optimization, module design and technical documentation.
+- 2–5 years Java preferred; less experience may be considered for Junior. Requires Java concurrency/networking/JVM, distributed systems, Spring, Docker, MyBatis, Dubbo/ZooKeeper, SQL, cache and messaging.
+- IANG/TTPS holders welcome; salary undisclosed. No explicit ASMTP statement.
+- This is a Web3-platform backend job, but it still requires Java production skills; “Junior” does not mean zero experience.
+
+### Hong Kong — BGE, Full Stack Developer (Blockchain)
+Listing: https://hk.indeed.com/q-blockchain-developer-l-admiralty%2C-hong-kong-island-jobs.html
+
+- Employer-provided listing range HK$35,000–50,000/month (Glassdoor mirror HK$35,000–55,000), permanent, Sheung Wan.
+- Work includes wallet management, on-chain transactions, asset reconciliation, system security/stability/performance.
+- Requires CS or related bachelor's and 3+ years software development; Go/Java backend plus React/Vue, MySQL/Redis, concurrency, idempotency and data consistency.
+- This is a real Web3-specific responsibility, but not a junior opening. The listed pay is one employer range, not a market median.
+
+### Binance — Web3 Security Specialist
+Official ATS: https://jobs.lever.co/binance/4db16bfd-a8af-4ac9-b4d2-2f055a199785
+
+- Remote, locations Asia / Hong Kong / Taiwan, Taipei; no years-of-experience requirement stated.
+- Researches new chains and DeFi projects, identifies architecture/security gaps, deconstructs exploits, converts findings into wallet detection rules, and documents attack patterns.
+- Requires deep blockchain protocol and smart-contract logic understanding, systematic research ability, data tools/AI and effective cross-team communication. Salary undisclosed.
+- This may be a security-research route with less emphasis on shipping Solidity applications, but “no years listed” is not proof of junior accessibility.
+
+### Binance — Web3 Security Data Analyst and Security Engineer (Golang)
+- [Web3 Security Data Analyst](https://jobs.lever.co/binance/f0749ca4-eecd-4edd-b46e-10b43c40eace): remote Asia/Taiwan/Hong Kong, but explicitly requires 5+ years in blockchain/anti-fraud/risk and SQL/Python/Spark/Flink/ML. Not junior.
+- [Security Engineer (Golang), 6-month contract](https://jobs.lever.co/binance/9aac692e-c567-49c3-ae73-8794d376d52a): remote Asia/Taiwan, but requires strong cloud/platform security, production Python, AWS/Kubernetes, CI/CD and incident response. It is a fixed-term contract and not beginner-level.
+
+### Hong Kong salary-source interpretation
+Glints 2026 table also gives Mid (3–5y) Backend Developer HK$41,000/month vs Blockchain Developer HK$31,800/month. The source does not publish sample counts or detailed methodology; treat it as a platform benchmark, not an audited median. Both Junior and Mid categories in this source show blockchain below backend, unlike the Randstad low/middle/high salary-band comparison (which is not seniority-based).
+
+### Updated Hong Kong role structure
+- RedotPay: payment-card backend, 1–3y Java, Web3 experience optional.
+- Universe Action: Web3 platform Java backend, 2–5y preferred, less experience considered for Junior.
+- BGE: wallet/on-chain/asset-reconciliation engineering, 3+y software development, HK$35k–50k.
+- No current junior Solidity-only role with transparent pay and confirmed Mainland-resident sponsorship has been verified.
+
+### Binance regional eligibility reminder
+The regional ATS snapshot includes remote roles for Asia, Hong Kong and Taiwan, but the relevant location lines do not explicitly list Mainland China. Confirm nationality, current location and employing entity with recruiting. “Asia” is not proof of Mainland-China eligibility.
